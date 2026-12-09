@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-rootkit-detection
 - **Description:** Rootkit Detection
-- **Implementation:** Rust crate — 2 source file(s), ~88 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~417 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** rootkit-detection: chkrootkit-style integrity checks (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
