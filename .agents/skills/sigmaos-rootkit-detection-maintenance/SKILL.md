@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rootkit-detection-maintenance
-description: Maintain SigmaOS-rootkit-detection (system): Rootkit Detection
+description: "Maintain SigmaOS-rootkit-detection (system): Rootkit Detection"
 ---
 
 # SigmaOS-rootkit-detection Maintenance & Parity Skill
