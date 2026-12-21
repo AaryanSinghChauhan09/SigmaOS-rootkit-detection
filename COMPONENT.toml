@@ -7,7 +7,7 @@ description = "Rootkit Detection"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-rootkit-detection"]
 depends_on = []
 
 [maturity]
