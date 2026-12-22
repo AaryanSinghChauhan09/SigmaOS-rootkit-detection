@@ -3,7 +3,7 @@ name = "SigmaOS-rootkit-detection"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Rootkit Detection"
+description = "Rootkit detection — chkrootkit/rkhunter-style integrity checks"
 upstream = []
 
 [contract]

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Rootkit Detection
+- **Description:** Rootkit detection — chkrootkit/rkhunter-style integrity checks
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rootkit-detection` · Version `0.1.0` · Kind `security` · Category `Security`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

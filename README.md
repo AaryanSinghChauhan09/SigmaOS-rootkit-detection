@@ -1,6 +1,6 @@
 # SigmaOS-rootkit-detection
 
-- **Description:** Rootkit Detection
+- **Description:** Rootkit detection — chkrootkit/rkhunter-style integrity checks
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~417 non-empty LOC
 - **Tests:** `tests/` present

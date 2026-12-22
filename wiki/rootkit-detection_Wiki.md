@@ -1,6 +1,6 @@
 # SigmaOS-rootkit-detection Component Wiki
 
-Rootkit Detection
+Rootkit detection — chkrootkit/rkhunter-style integrity checks
 
 ## Component contract
 

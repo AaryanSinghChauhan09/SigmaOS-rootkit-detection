@@ -1,10 +1,10 @@
 # SigmaOS-rootkit-detection
 
-Rootkit Detection
+Rootkit detection — chkrootkit/rkhunter-style integrity checks
 
 ## Overview
 
-`SigmaOS-rootkit-detection` — Rootkit Detection. It follows the fleet-wide
+`SigmaOS-rootkit-detection` — Rootkit detection — chkrootkit/rkhunter-style integrity checks. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

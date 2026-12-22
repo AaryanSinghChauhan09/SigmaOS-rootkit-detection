@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-rootkit-detection
-- **Description:** Rootkit Detection
+- **Description:** Rootkit detection — chkrootkit/rkhunter-style integrity checks
 - **Implementation:** Rust — 3 source file(s), ~427 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
