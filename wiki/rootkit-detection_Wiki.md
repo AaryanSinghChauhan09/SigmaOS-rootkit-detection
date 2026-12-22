@@ -4,7 +4,7 @@ Rootkit Detection
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-rootkit-detection`
 - **Maturity:** Implemented
 - **Language:** rust
 
