@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-rootkit-detection` code, tests, manif
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-rootkit-detection" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
